@@ -148,6 +148,6 @@ jobs:
               URL: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}\n
               Job: delete-branches      - ${{ needs.delete-branches.result }}\n
               Job: delete-workflow-runs - ${{ needs.delete-workflow-runs.result }}\n
-              Job: stale-issues-prs    - ${{ needs.stale-issues-prs.result }}\n
-              Job: update-pre-commit   - ${{ needs.update-pre-commit.result }}
+              Job: stale-issues-prs     - ${{ needs.stale-issues-prs.result }}\n
+              Job: update-pre-commit    - ${{ needs.update-pre-commit.result }}
               ```"
